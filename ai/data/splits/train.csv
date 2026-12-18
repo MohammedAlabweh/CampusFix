@@ -1,0 +1,292 @@
+id,text,category,priority,area,source,group,checked
+1,water is pouring through the ceiling in our kitchen,plumbing_water,emergency,halls,generated,1,no
+2,theres water coming down from the light fitting in the kitchen ceiling!!,plumbing_water,emergency,halls,generated,1,no
+3,"big leak from the flat above, water dripping through our ceiling everywhere",plumbing_water,emergency,halls,generated,1,no
+4,the pipe under the bathroom sink burst and the floor is flooding,plumbing_water,emergency,halls,generated,2,no
+5,"burst pipe in my en suite, water spraying everywhere and i cant stop it",plumbing_water,emergency,halls,generated,2,no
+6,"water gushing out from under the sink, bathroom floor is completely flooded",plumbing_water,emergency,halls,generated,2,no
+7,no water at all coming out of any tap in the flat,plumbing_water,emergency,halls,generated,3,no
+8,"we have no water supply, taps and toilet not working at all",plumbing_water,emergency,halls,generated,3,no
+9,"all the taps in our flat stopped working, zero water",plumbing_water,emergency,halls,generated,3,no
+13,shower wont turn off and the tray is overflowing onto the floor,plumbing_water,emergency,halls,generated,5,no
+14,shower is stuck on full and water is going all over the bathroom floor,plumbing_water,emergency,halls,generated,5,no
+15,toilet is blocked and wont flush,plumbing_water,urgent,halls,generated,6,no
+16,"our toilet is completely blocked, water rising when we flush",plumbing_water,urgent,halls,generated,6,no
+17,the toilet in my ensuite is clogged and can't be used,plumbing_water,urgent,halls,generated,6,no
+18,"kitchen sink is completely blocked, water not draining at all",plumbing_water,urgent,halls,generated,7,no
+19,"sink in the kitchen full of dirty water, totally blocked",plumbing_water,urgent,halls,generated,7,no
+20,"kitchen drain blocked and smells bad, nothing goes down",plumbing_water,urgent,halls,generated,7,no
+21,toilet in the female toilets on level 2 of the library is blocked,plumbing_water,urgent,campus,generated,8,no
+22,"blocked toilet in R block, first floor gents",plumbing_water,urgent,campus,generated,8,no
+23,"shower drain completely blocked, water stays in the tray after every shower",plumbing_water,urgent,halls,generated,9,no
+24,"shower not draining at all, standing water",plumbing_water,urgent,halls,generated,9,no
+28,kitchen tap keeps dripping even when fully turned off,plumbing_water,routine,halls,generated,11,no
+29,"dripping tap in the kitchen, it doesnt stop",plumbing_water,routine,halls,generated,11,no
+30,the cold tap drips constantly,plumbing_water,routine,halls,generated,11,no
+31,"small leak under the kitchen sink, a bit of water in the cupboard",plumbing_water,routine,halls,generated,12,no
+32,"slow leak from the pipe under the sink, there's a small puddle every morning",plumbing_water,routine,halls,generated,12,no
+33,toilet keeps running after flushing,plumbing_water,routine,halls,generated,13,no
+34,"the toilet cistern never stops filling, you can hear water running all night",plumbing_water,routine,halls,generated,13,no
+35,toilet flush keeps running constantly,plumbing_water,routine,halls,generated,13,no
+36,toilet seat is broken and loose,plumbing_water,routine,halls,generated,14,no
+37,the toilet seat came off its hinges,plumbing_water,routine,halls,generated,14,no
+40,shower head is leaking from the hose,plumbing_water,routine,halls,generated,16,no
+41,water sprays out of the shower hose connection,plumbing_water,routine,halls,generated,16,no
+42,water fountain on level 1 of the library isn't working,plumbing_water,routine,campus,generated,17,no
+43,the drinking water refill station in the Exhibition Centre is broken,plumbing_water,routine,campus,generated,17,no
+46,no hot water in the flat since this morning,heating_hot_water,urgent,halls,generated,19,no
+47,"we have no hot water at all, showers are freezing",heating_hot_water,urgent,halls,generated,19,no
+48,hot water not working in the whole flat,heating_hot_water,urgent,halls,generated,19,no
+52,my shower only runs cold water,heating_hot_water,urgent,halls,generated,21,no
+53,"shower water is ice cold, no hot water in my ensuite",heating_hot_water,urgent,halls,generated,21,no
+56,boiler shows an error code and we've lost heating and hot water,heating_hot_water,urgent,halls,generated,23,no
+57,the boiler keeps cutting out so no hot water or heating,heating_hot_water,urgent,halls,generated,23,no
+58,radiator in my room is only warm at the bottom,heating_hot_water,routine,halls,generated,24,no
+59,radiator only heats up halfway,heating_hot_water,routine,halls,generated,24,no
+60,"my radiator is lukewarm, think it needs bleeding",heating_hot_water,routine,halls,generated,24,no
+61,shower pressure is really low,heating_hot_water,routine,halls,generated,25,no
+62,"the shower is just a trickle, very weak pressure",heating_hot_water,routine,halls,generated,25,no
+66,"it is way too hot in the library silent study area, heating seems stuck on",heating_hot_water,routine,campus,generated,27,no
+67,"room 3E is boiling hot, the heating won't turn down",heating_hot_water,routine,campus,generated,27,no
+68,hot water takes ages to come through in the kitchen tap,heating_hot_water,routine,halls,generated,28,no
+69,kitchen tap water is only lukewarm,heating_hot_water,routine,halls,generated,28,no
+70,radiator is making loud banging noises at night,heating_hot_water,routine,halls,generated,29,no
+71,heating pipes are knocking and banging loudly,heating_hot_water,routine,halls,generated,29,no
+75,socket in my room sparked and there's a burning smell,electrical_lighting,emergency,halls,generated,31,no
+76,plug socket is sparking when i plug something in and smells like burning,electrical_lighting,emergency,halls,generated,31,no
+77,there is smoke coming from the plug socket in the kitchen,electrical_lighting,emergency,halls,generated,31,no
+78,"power cut in the whole of Q block, everything is off",electrical_lighting,emergency,campus,generated,32,no
+79,"no electricity in the entire building, lights and computers all off",electrical_lighting,emergency,campus,generated,32,no
+82,the light in my bedroom isn't working,electrical_lighting,routine,halls,generated,34,no
+83,"bedroom ceiling light stopped working, think the bulb has gone",electrical_lighting,routine,halls,generated,34,no
+84,my room light is dead,electrical_lighting,routine,halls,generated,34,no
+88,one of the sockets by my desk doesn't work,electrical_lighting,routine,halls,generated,36,no
+89,plug socket next to the bed has no power,electrical_lighting,routine,halls,generated,36,no
+90,the double socket in my room stopped working,electrical_lighting,routine,halls,generated,36,no
+97,lights in the car park near the Exhibition Centre are off at night,electrical_lighting,routine,campus,generated,40,no
+98,"street lamp on the path to the halls is not working, very dark",electrical_lighting,routine,campus,generated,40,no
+99,desk lamp fitting on the wall is loose,electrical_lighting,routine,halls,generated,41,no
+100,reading light above my bed doesn't switch on,electrical_lighting,routine,halls,generated,41,no
+101,plug sockets on the desks in the library level 3 aren't working,electrical_lighting,routine,campus,generated,42,no
+102,charging points in the study area don't have power,electrical_lighting,routine,campus,generated,42,no
+103,the trip switch keeps going off when we use the kettle and toaster together,electrical_lighting,routine,halls,generated,43,no
+104,fuse box keeps tripping in the kitchen but power comes back when we reset it,electrical_lighting,routine,halls,generated,43,no
+105,the oven in our kitchen won't turn on,kitchen_appliances,urgent,halls,generated,44,no
+106,oven not heating up at all,kitchen_appliances,urgent,halls,generated,44,no
+107,"our oven is broken, it doesn't get hot",kitchen_appliances,urgent,halls,generated,44,no
+111,fridge has stopped working and our food is going off,kitchen_appliances,urgent,halls,generated,46,no
+112,"the fridge is warm inside, not cooling at all",kitchen_appliances,urgent,halls,generated,46,no
+113,our fridge isnt cold anymore,kitchen_appliances,urgent,halls,generated,46,no
+114,"freezer stopped working, everything has defrosted",kitchen_appliances,urgent,halls,generated,47,no
+115,"the freezer is not freezing, ice cream is liquid",kitchen_appliances,urgent,halls,generated,47,no
+116,"freezer compartment broken, water leaking out of it",kitchen_appliances,urgent,halls,generated,47,no
+117,two of the four hob rings don't work,kitchen_appliances,urgent,halls,generated,48,no
+118,only one ring on the cooker works,kitchen_appliances,urgent,halls,generated,48,no
+121,the extractor fan above the cooker isn't working,kitchen_appliances,routine,halls,generated,50,no
+122,cooker hood fan doesn't turn on,kitchen_appliances,routine,halls,generated,50,no
+123,the light inside the fridge is broken,kitchen_appliances,routine,halls,generated,51,no
+124,fridge light doesn't come on,kitchen_appliances,routine,halls,generated,51,no
+125,fridge door seal is coming off,kitchen_appliances,routine,halls,generated,52,no
+126,the rubber seal on the freezer door is torn,kitchen_appliances,routine,halls,generated,52,no
+127,the oven clock keeps flashing and we can't set the timer,kitchen_appliances,routine,halls,generated,53,no
+128,oven timer is broken,kitchen_appliances,routine,halls,generated,53,no
+131,washing machine in the laundry room isn't spinning,kitchen_appliances,routine,halls,generated,55,no
+132,one of the washing machines in the laundrette keeps showing an error,kitchen_appliances,routine,halls,generated,55,no
+133,dryer in the laundry room doesn't heat up,kitchen_appliances,routine,halls,generated,56,no
+134,tumble dryer finishes but clothes are still wet,kitchen_appliances,routine,halls,generated,56,no
+135,microwave in the student kitchen in 2D is broken,kitchen_appliances,routine,campus,generated,57,no
+136,the microwave in the common room stopped working,kitchen_appliances,routine,campus,generated,57,no
+137,hot water tap in the staff kitchen in S block isn't working,kitchen_appliances,routine,campus,generated,58,no
+138,the boiling water dispenser in the study kitchen is broken,kitchen_appliances,routine,campus,generated,58,no
+142,the flat front door doesn't lock anymore,doors_windows_locks,urgent,halls,generated,60,no
+143,"our main flat door won't close and lock properly, anyone can walk in",doors_windows_locks,urgent,halls,generated,60,no
+144,front door of the flat isn't latching,doors_windows_locks,urgent,halls,generated,60,no
+145,my key card isn't opening my room door,doors_windows_locks,urgent,halls,generated,61,no
+146,card reader on my door flashes red and won't open,doors_windows_locks,urgent,halls,generated,61,no
+147,fob not working on the flat door even though it's new,doors_windows_locks,urgent,halls,generated,61,no
+148,"my window won't close, it's stuck open",doors_windows_locks,urgent,halls,generated,62,no
+149,bedroom window is stuck wide open and i can't shut it,doors_windows_locks,urgent,halls,generated,62,no
+154,door handle on my bedroom door is loose,doors_windows_locks,routine,halls,generated,65,no
+155,the handle on my door keeps falling off,doors_windows_locks,routine,halls,generated,65,no
+156,wobbly door handle in the bathroom,doors_windows_locks,routine,halls,generated,65,no
+157,the window handle is broken but the window is closed,doors_windows_locks,routine,halls,generated,66,no
+158,"window handle snapped off, window still shuts",doors_windows_locks,routine,halls,generated,66,no
+163,window restrictor is loose,doors_windows_locks,routine,halls,generated,69,no
+164,the restrictor on my window is broken so it only opens a tiny bit,doors_windows_locks,routine,halls,generated,69,no
+165,automatic door at the library entrance is very slow to open,doors_windows_locks,routine,campus,generated,70,no
+166,the sliding door by the SU keeps getting stuck halfway,doors_windows_locks,routine,campus,generated,70,no
+171,wardrobe lock doesn't work,doors_windows_locks,routine,halls,generated,73,no
+172,the lockable drawer in my desk is jammed,doors_windows_locks,routine,halls,generated,73,no
+175,my desk chair is broken,furniture_fittings,routine,halls,generated,75,no
+176,the wheel came off my desk chair,furniture_fittings,routine,halls,generated,75,no
+177,"chair in my room collapsed, the back snapped",furniture_fittings,routine,halls,generated,75,no
+178,wardrobe door has come off its hinge,furniture_fittings,routine,halls,generated,76,no
+179,the door on my wardrobe is hanging off,furniture_fittings,routine,halls,generated,76,no
+180,wardrobe door fell off,furniture_fittings,routine,halls,generated,76,no
+181,bed slats are broken,furniture_fittings,routine,halls,generated,77,no
+182,one of the slats under my mattress snapped,furniture_fittings,routine,halls,generated,77,no
+183,my bed frame is creaking and one side has dropped,furniture_fittings,routine,halls,generated,77,no
+187,shelf in the kitchen cupboard has collapsed,furniture_fittings,routine,halls,generated,79,no
+188,the shelf above my desk is coming away from the wall,furniture_fittings,routine,halls,generated,79,no
+189,kitchen cupboard door is hanging off,furniture_fittings,routine,halls,generated,80,no
+190,cupboard door in the kitchen fell off its hinge,furniture_fittings,routine,halls,generated,80,no
+191,desk drawer is broken and won't slide,furniture_fittings,routine,halls,generated,81,no
+192,the drawer runners in my desk are broken,furniture_fittings,routine,halls,generated,81,no
+193,mattress is ripped and the springs are poking out,furniture_fittings,routine,halls,generated,82,no
+194,my mattress has a spring sticking out,furniture_fittings,routine,halls,generated,82,no
+195,noticeboard in my room fell off the wall,furniture_fittings,routine,halls,generated,83,no
+196,the pinboard has come loose,furniture_fittings,routine,halls,generated,83,no
+199,mirror in the bathroom is loose,furniture_fittings,routine,halls,generated,85,no
+200,the bathroom cabinet is coming off the wall,furniture_fittings,routine,halls,generated,85,no
+201,towel rail in the bathroom has come off,furniture_fittings,routine,halls,generated,86,no
+202,the toilet roll holder is broken,furniture_fittings,routine,halls,generated,86,no
+205,several chairs in lecture theatre 2B are broken,furniture_fittings,routine,campus,generated,88,no
+206,a seat in the lecture theatre won't fold down,furniture_fittings,routine,campus,generated,88,no
+207,a table in the library group study room has a broken leg,furniture_fittings,routine,campus,generated,89,no
+208,desk in the silent study area is wobbly and unsafe to lean on,furniture_fittings,routine,campus,generated,89,no
+213,ceiling tile is missing in the corridor outside 4D,furniture_fittings,routine,campus,generated,92,no
+214,a ceiling tile is stained and sagging in room 2Q50,furniture_fittings,routine,campus,generated,92,no
+215,the projector in lecture room 3B021 isn't working,it_av,routine,campus,generated,93,no
+216,projector won't turn on in seminar room 2D,it_av,routine,campus,generated,93,no
+217,no display from the projector in the classroom,it_av,routine,campus,generated,93,no
+222,speakers in the seminar room don't play any sound,it_av,routine,campus,generated,96,no
+223,no audio from the room PC in 2B,it_av,routine,campus,generated,96,no
+224,a PC in the library won't turn on,it_av,routine,campus,generated,97,no
+225,computer number 12 in the 2Q lab is dead,it_av,routine,campus,generated,97,no
+226,one of the library computers has a black screen,it_av,routine,campus,generated,97,no
+227,keyboard on the PC in the lab is missing keys,it_av,routine,campus,generated,98,no
+228,mouse on computer 7 in the library doesn't work,it_av,routine,campus,generated,98,no
+229,printer on library level 2 is jammed,it_av,routine,campus,generated,99,no
+230,the printer near the SU keeps saying paper jam,it_av,routine,campus,generated,99,no
+231,printer in the library is out of order,it_av,routine,campus,generated,99,no
+232,wifi in our flat keeps dropping out,it_av,routine,halls,generated,100,no
+233,the internet in my room is really slow and disconnects,it_av,routine,halls,generated,100,no
+234,eduroam doesn't work in my bedroom,it_av,routine,halls,generated,100,no
+235,no internet in the whole halls block since yesterday,it_av,urgent,halls,generated,101,no
+236,the wifi is completely down for our whole building,it_av,urgent,halls,generated,101,no
+237,the ethernet port in my room doesn't work,it_av,routine,halls,generated,102,no
+238,network socket by my desk is dead,it_av,routine,halls,generated,102,no
+239,the screen in the group study room won't connect,it_av,routine,campus,generated,103,no
+240,the wall TV in the study pod doesn't show anything,it_av,routine,campus,generated,103,no
+241,lecture capture camera in room 2D isn't recording,it_av,routine,campus,generated,104,no
+242,the recording camera in the theatre seems broken,it_av,routine,campus,generated,104,no
+243,all computers in the 2Q computer lab are down and there is an exam there this afternoon,it_av,urgent,campus,generated,105,no
+244,none of the lab PCs work and we have a practical assessment in an hour,it_av,urgent,campus,generated,105,no
+245,we have mice in the kitchen,cleaning_pests,urgent,halls,generated,106,no
+246,"saw a mouse running behind the fridge, there are droppings everywhere",cleaning_pests,urgent,halls,generated,106,no
+247,there are mice droppings in our food cupboard,cleaning_pests,urgent,halls,generated,106,no
+248,"i think there are bed bugs in my mattress, i keep getting bitten",cleaning_pests,urgent,halls,generated,107,no
+249,"bed bugs in my room, i found them in the bed",cleaning_pests,urgent,halls,generated,107,no
+250,cockroaches in the kitchen,cleaning_pests,urgent,halls,generated,108,no
+251,found loads of cockroaches under the sink,cleaning_pests,urgent,halls,generated,108,no
+252,there's a rat in the bin store,cleaning_pests,urgent,halls,generated,109,no
+253,saw a rat near the bins outside our block,cleaning_pests,urgent,halls,generated,109,no
+257,ants all over the kitchen counter,cleaning_pests,routine,halls,generated,111,no
+258,we have an ant problem in the kitchen,cleaning_pests,routine,halls,generated,111,no
+261,bins outside the block are overflowing,cleaning_pests,routine,halls,generated,113,no
+262,the bin store hasn't been emptied and it's piling up,cleaning_pests,routine,halls,generated,113,no
+265,the toilets on level 3 of the library are really dirty and there's no soap,cleaning_pests,routine,campus,generated,115,no
+266,no toilet paper or hand towels in the gents in R block,cleaning_pests,routine,campus,generated,115,no
+267,someone was sick on the stairs in D block,cleaning_pests,routine,campus,generated,116,no
+268,there's broken food and drink spilled all over the seminar room floor,cleaning_pests,routine,campus,generated,116,no
+269,"large spill on the floor by the library entrance, it's really slippery",cleaning_pests,urgent,campus,generated,117,no
+270,"puddle of liquid on the stairs in 2Q, someone could slip",cleaning_pests,urgent,campus,generated,117,no
+271,bad smell coming from the drain in the bathroom,cleaning_pests,routine,halls,generated,118,no
+272,sewage smell in the en suite,cleaning_pests,routine,halls,generated,118,no
+273,pigeons nesting on our window ledge,cleaning_pests,routine,halls,generated,119,no
+274,birds getting into the roof space above our flat,cleaning_pests,routine,halls,generated,119,no
+275,i can smell gas in the kitchen,safety,emergency,halls,generated,120,no
+276,strong gas smell near the cooker,safety,emergency,halls,generated,120,no
+277,there's a gas leak smell in our flat,safety,emergency,halls,generated,120,no
+278,someone is stuck in the lift in 2Q,safety,emergency,campus,generated,121,no
+279,lift broke down between floors with people inside,safety,emergency,campus,generated,121,no
+280,we're trapped in the lift in the library,safety,emergency,campus,generated,121,no
+283,window glass is smashed and there are sharp pieces everywhere,safety,emergency,halls,generated,123,no
+284,"the window in the kitchen shattered, broken glass all over the floor",safety,emergency,halls,generated,123,no
+292,the fire door in our corridor doesn't close by itself,safety,urgent,halls,generated,127,no
+293,fire door is propped and the closer is broken,safety,urgent,halls,generated,127,no
+294,fire door won't shut properly,safety,urgent,halls,generated,127,no
+295,the smoke alarm in the kitchen has been removed or fallen off,safety,urgent,halls,generated,128,no
+296,the smoke detector has fallen off the ceiling,safety,urgent,halls,generated,128,no
+301,lift in N block is out of order and it's the only step-free access,safety,urgent,campus,generated,131,no
+302,the lift isn't working and wheelchair users can't get to the first floor,safety,urgent,campus,generated,131,no
+303,handrail on the stairs to our flat is loose,safety,urgent,halls,generated,132,no
+304,the banister is coming away from the wall,safety,urgent,halls,generated,132,no
+305,"paving slab is loose on the path outside the library, trip hazard",safety,routine,campus,generated,133,no
+306,broken paving stones on the footpath to Frenchay halls,safety,routine,campus,generated,133,no
+307,the emergency exit sign light is out in the corridor,safety,urgent,campus,generated,134,no
+308,fire exit sign isn't lit in room 3E,safety,urgent,campus,generated,134,no
+309,carbon monoxide alarm is showing a fault light,safety,urgent,halls,generated,135,no
+310,the CO alarm has a flashing yellow light,safety,urgent,halls,generated,135,no
+314,i forgot my uwe password and can't log in,no_repair_needed,none,both,generated,137,no
+315,how do i reset my student account password,no_repair_needed,none,both,generated,137,no
+316,locked out of my uwe account,no_repair_needed,none,both,generated,137,no
+320,i lost my student card,no_repair_needed,none,both,generated,139,no
+321,"my id card is missing, how do i get a new one",no_repair_needed,none,both,generated,139,no
+322,where do i collect my parcel,no_repair_needed,none,halls,generated,140,no
+323,"my delivery was signed for but i don't have it, where is the post room",no_repair_needed,none,halls,generated,140,no
+324,my flatmates are being really loud every night,no_repair_needed,none,halls,generated,141,no
+325,noise from the flat upstairs until 3am every night,no_repair_needed,none,halls,generated,141,no
+326,people partying in the next flat and i can't sleep,no_repair_needed,none,halls,generated,141,no
+327,my flatmate never cleans the kitchen,no_repair_needed,none,halls,generated,142,no
+328,the kitchen is a mess because my flatmates leave dirty dishes,no_repair_needed,none,halls,generated,142,no
+329,how do i book a group study room in the library,no_repair_needed,none,campus,generated,143,no
+330,can i reserve a room for a group project meeting,no_repair_needed,none,campus,generated,143,no
+331,how do i top up my printing credit,no_repair_needed,none,campus,generated,144,no
+332,"i have no print credit, how do i add money",no_repair_needed,none,campus,generated,144,no
+333,how do i connect to eduroam on my phone,no_repair_needed,none,both,generated,145,no
+334,can't figure out how to set up the wifi on my new laptop,no_repair_needed,none,both,generated,145,no
+335,when is my rent due,no_repair_needed,none,halls,generated,146,no
+336,i have a question about my accommodation payment,no_repair_needed,none,halls,generated,146,no
+339,where is the lost property office,no_repair_needed,none,campus,generated,148,no
+340,"i left my water bottle in lecture room 2B yesterday, where can i find it",no_repair_needed,none,campus,generated,148,no
+343,when are the bins collected,no_repair_needed,none,halls,generated,150,no
+344,what day do we put the recycling out,no_repair_needed,none,halls,generated,150,no
+345,can we have a parcel delivered to the halls reception,no_repair_needed,none,halls,generated,151,no
+346,what is the address for my halls,no_repair_needed,none,halls,generated,151,no
+347,"the fire alarm test is this week, do we need to leave",no_repair_needed,none,halls,generated,152,no
+348,is there a fire alarm test today,no_repair_needed,none,halls,generated,152,no
+349,"i'm not sure how to use the washing machines, is there a guide",no_repair_needed,none,both,generated,153,no
+350,how do i pay for the laundry,no_repair_needed,none,both,generated,153,no
+351,"my teams won't load on the library computer, what should i do",no_repair_needed,none,campus,generated,154,no
+352,outlook keeps asking me to sign in on the lab pc,no_repair_needed,none,campus,generated,154,no
+353,"the heating is on but i'd like it a bit warmer, how do i turn it up",no_repair_needed,none,halls,generated,155,no
+354,how do i use the thermostat in my room,no_repair_needed,none,halls,generated,155,no
+357,light broken,electrical_lighting,routine,both,generated,157,no
+358,bulb gone,electrical_lighting,routine,both,generated,157,no
+359,door wont lock,doors_windows_locks,urgent,both,generated,158,no
+360,cant lock door,doors_windows_locks,urgent,both,generated,158,no
+361,no hot water,heating_hot_water,urgent,both,generated,159,no
+362,hot water not working,heating_hot_water,urgent,both,generated,159,no
+363,gas smell,safety,emergency,both,generated,160,no
+364,smells of gas,safety,emergency,both,generated,160,no
+365,"massive leak, water everywhere",plumbing_water,emergency,both,generated,161,no
+366,flood!!,plumbing_water,emergency,both,generated,161,no
+369,chair broken,furniture_fittings,routine,both,generated,163,no
+370,broken table,furniture_fittings,routine,both,generated,163,no
+371,someone stuck in lift,safety,emergency,both,generated,164,no
+372,lift stuck with person inside,safety,emergency,both,generated,164,no
+373,mice,cleaning_pests,urgent,halls,generated,165,no
+374,mouse in flat,cleaning_pests,urgent,halls,generated,165,no
+377,the fire door in our corridor squeaks when it opens,doors_windows_locks,routine,halls,generated,167,no
+378,fire door hinge is squeaky but it closes fine,doors_windows_locks,routine,halls,generated,167,no
+383,the smoke from cooking sets off the alarm because the extractor is weak,kitchen_appliances,routine,halls,generated,170,no
+384,"every time we cook toast the smoke alarm goes off, the cooker fan doesn't do much",kitchen_appliances,routine,halls,generated,170,no
+385,lights went out and there's a smell of burning plastic from the fuse box,electrical_lighting,emergency,halls,generated,171,no
+386,burning smell from the consumer unit and the power tripped,electrical_lighting,emergency,halls,generated,171,no
+387,water leaking from the flat above and it's running down the wall onto the sockets,plumbing_water,emergency,halls,generated,172,no
+388,leak through the ceiling right above the plug sockets,plumbing_water,emergency,halls,generated,172,no
+391,a tree branch has fallen across the path and pulled down some cables,safety,emergency,campus,generated,174,no
+392,fallen tree blocking the road with wires down,safety,emergency,campus,generated,174,no
+393,the library is too noisy in the silent zone,no_repair_needed,none,campus,generated,175,no
+394,people talking loudly in the quiet study area,no_repair_needed,none,campus,generated,175,no
+395,the vending machine took my money and didn't give me a drink,no_repair_needed,none,campus,generated,176,no
+396,lost a pound in the vending machine in 2D,no_repair_needed,none,campus,generated,176,no
+397,the self service machine in the library won't scan my books,it_av,routine,campus,generated,177,no
+398,book return kiosk is not working,it_av,routine,campus,generated,177,no
+399,smoke is coming out of the oven and it won't switch off,kitchen_appliances,emergency,halls,generated,178,no
+400,the oven is smoking and turning it off at the switch does nothing,kitchen_appliances,emergency,halls,generated,178,no
+403,the railing on the walkway outside our flat is hanging off and could fall,safety,emergency,halls,generated,180,no
+404,"balcony railing has come loose, someone could fall",safety,emergency,halls,generated,180,no
+405,our flat front door was forced open in a break in and can't be secured,doors_windows_locks,emergency,halls,generated,181,no
+406,the flat door has been kicked in and won't close at all,doors_windows_locks,emergency,halls,generated,181,no

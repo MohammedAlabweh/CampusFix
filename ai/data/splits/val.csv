@@ -1,0 +1,59 @@
+id,text,category,priority,area,source,group,checked
+10,toilets in the ground floor of 2Q are overflowing and water is spreading into the corridor,plumbing_water,emergency,campus,generated,4,no
+11,"flooding in the mens toilets near the library entrance, water going into the hallway",plumbing_water,emergency,campus,generated,4,no
+12,water flooding out of the accessible toilet onto the corridor floor,plumbing_water,emergency,campus,generated,4,no
+25,the bathroom sink drains really slowly,plumbing_water,routine,halls,generated,10,no
+26,basin in my room takes ages to drain,plumbing_water,routine,halls,generated,10,no
+27,slow draining sink in the bathroom,plumbing_water,routine,halls,generated,10,no
+44,bathroom sink plug is stuck and won't come up,plumbing_water,routine,halls,generated,18,no
+45,the plug in the basin is jammed,plumbing_water,routine,halls,generated,18,no
+63,radiator valve is stuck and i cant turn the heating down,heating_hot_water,routine,halls,generated,26,no
+64,"cant adjust the radiator, the knob is stuck on full",heating_hot_water,routine,halls,generated,26,no
+65,"radiator thermostat knob broken, room is too hot",heating_hot_water,routine,halls,generated,26,no
+80,wires are hanging out of the ceiling light and it's buzzing,electrical_lighting,emergency,halls,generated,33,no
+81,the light switch is cracked and i can see bare wires,electrical_lighting,emergency,halls,generated,33,no
+95,the light outside our flat door is broken so the stairwell is dark,electrical_lighting,routine,halls,generated,39,no
+96,stairwell light near our flat has gone out,electrical_lighting,routine,halls,generated,39,no
+108,"the hob isn't working, none of the rings heat up",kitchen_appliances,urgent,halls,generated,45,no
+109,"cooker hob is dead, can't cook anything",kitchen_appliances,urgent,halls,generated,45,no
+110,electric hob not turning on,kitchen_appliances,urgent,halls,generated,45,no
+119,oven door glass is cracked,kitchen_appliances,urgent,halls,generated,49,no
+120,the oven door won't close properly and the heat escapes,kitchen_appliances,urgent,halls,generated,49,no
+129,salad drawer in the fridge is cracked,kitchen_appliances,routine,halls,generated,54,no
+130,fridge shelf has snapped in half,kitchen_appliances,routine,halls,generated,54,no
+150,the main entrance door to F block won't lock at night,doors_windows_locks,urgent,campus,generated,63,no
+151,external door in 2Q is not closing so the building isn't secure,doors_windows_locks,urgent,campus,generated,63,no
+152,the key snapped in the lock of my room door,doors_windows_locks,urgent,halls,generated,64,no
+153,key broke off inside my door lock,doors_windows_locks,urgent,halls,generated,64,no
+159,"bathroom door doesn't close properly, it sticks",doors_windows_locks,routine,halls,generated,67,no
+160,my en suite door is catching on the floor,doors_windows_locks,routine,halls,generated,67,no
+161,kitchen door slams shut really hard,doors_windows_locks,routine,halls,generated,68,no
+162,the door closer on our kitchen door is too strong and slams,doors_windows_locks,routine,halls,generated,68,no
+169,lots of condensation on the window and the seal has gone,doors_windows_locks,routine,halls,generated,72,no
+170,draught coming in round the window frame,doors_windows_locks,routine,halls,generated,72,no
+209,flooring in the kitchen is lifting at the edge,furniture_fittings,routine,halls,generated,90,no
+210,the lino in the bathroom is peeling up,furniture_fittings,routine,halls,generated,90,no
+220,the microphone in the lecture theatre isn't working,it_av,routine,campus,generated,95,no
+221,lapel mic in the lecture hall cuts out constantly,it_av,routine,campus,generated,95,no
+263,flies everywhere in the kitchen,cleaning_pests,routine,halls,generated,114,no
+264,fruit flies in our flat won't go away,cleaning_pests,routine,halls,generated,114,no
+289,smoke alarm keeps beeping every minute,safety,urgent,halls,generated,126,no
+290,"the fire alarm in my room is chirping, i think the battery is low",safety,urgent,halls,generated,126,no
+291,smoke detector making a beeping noise,safety,urgent,halls,generated,126,no
+299,fire blanket is missing from the kitchen,safety,urgent,halls,generated,130,no
+300,the fire extinguisher in our corridor has been set off and is empty,safety,urgent,halls,generated,130,no
+311,"i lost my work on a library computer, how do i get it back",no_repair_needed,none,campus,generated,136,no
+312,the library pc logged me out and my unsaved essay is gone,no_repair_needed,none,campus,generated,136,no
+313,my files disappeared from the computer in the lab,no_repair_needed,none,campus,generated,136,no
+337,can i change rooms to a different flat,no_repair_needed,none,halls,generated,147,no
+338,i want to move to another hall,no_repair_needed,none,halls,generated,147,no
+375,my amazon fire stick won't connect to the wifi in my room,no_repair_needed,none,halls,generated,166,no
+376,how do i get my fire tv stick working on the halls internet,no_repair_needed,none,halls,generated,166,no
+381,"the shower gets too hot sometimes, water temperature jumps around",heating_hot_water,routine,halls,generated,169,no
+382,shower temperature keeps changing between hot and warm,heating_hot_water,routine,halls,generated,169,no
+389,"a small drip from the ceiling in the bathroom after showers, think it's condensation",plumbing_water,routine,halls,generated,173,no
+390,a few drops of water from the bathroom ceiling now and then,plumbing_water,routine,halls,generated,173,no
+401,a sprinkler went off and is flooding the room,plumbing_water,emergency,campus,generated,179,no
+402,"sprinkler head burst in the corridor, water everywhere",plumbing_water,emergency,campus,generated,179,no
+407,water came out of the light switch when i pressed it,electrical_lighting,emergency,halls,generated,182,no
+408,the light switch in the bathroom is wet and gave me a small shock,electrical_lighting,emergency,halls,generated,182,no

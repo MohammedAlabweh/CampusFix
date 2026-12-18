@@ -14,3 +14,4 @@ Folders:
 
 - `data/`: labelled descriptions (see `data/README.md` for the format)
 - `notebooks/`: experiments and evaluation
+- `scripts/`: dataset checking and splitting

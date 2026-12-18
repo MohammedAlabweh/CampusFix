@@ -1,0 +1,60 @@
+id,text,category,priority,area,source,group,checked
+38,tap in the toilets by the SU keeps running and wont turn off properly,plumbing_water,routine,campus,generated,15,no
+39,one of the taps in the 3D toilets is dripping,plumbing_water,routine,campus,generated,15,no
+49,"heating not working, the radiators are all cold",heating_hot_water,urgent,halls,generated,20,no
+50,"no heating in my room, the radiator is stone cold",heating_hot_water,urgent,halls,generated,20,no
+51,our heating has stopped working and the flat is freezing,heating_hot_water,urgent,halls,generated,20,no
+54,"no heating in lecture room 2B020, it's freezing",heating_hot_water,urgent,campus,generated,22,no
+55,"heating seems off in the whole of N block, really cold in the classrooms",heating_hot_water,urgent,campus,generated,22,no
+72,all the power in our flat has gone off,electrical_lighting,emergency,halls,generated,30,no
+73,"the whole flat has no electricity, nothing works",electrical_lighting,emergency,halls,generated,30,no
+74,"complete power cut in our flat, the trip switch won't reset",electrical_lighting,emergency,halls,generated,30,no
+85,kitchen lights keep flickering,electrical_lighting,routine,halls,generated,35,no
+86,the strip light in the kitchen flickers all the time,electrical_lighting,routine,halls,generated,35,no
+87,flickering light in our kitchen,electrical_lighting,routine,halls,generated,35,no
+91,corridor lights on the 2nd floor of D block are out,electrical_lighting,routine,campus,generated,37,no
+92,half the lights in the corridor outside 4D are not working,electrical_lighting,routine,campus,generated,37,no
+93,the bathroom light and extractor fan don't come on,electrical_lighting,routine,halls,generated,38,no
+94,en suite light not working,electrical_lighting,routine,halls,generated,38,no
+139,my bedroom door won't lock,doors_windows_locks,urgent,halls,generated,59,no
+140,"the lock on my room door is broken, i can't lock it",doors_windows_locks,urgent,halls,generated,59,no
+141,"bedroom door lock is faulty, key just spins",doors_windows_locks,urgent,halls,generated,59,no
+167,door frame is cracked near the hinge,doors_windows_locks,routine,halls,generated,71,no
+168,wood on my door frame has split,doors_windows_locks,routine,halls,generated,71,no
+173,blind in seminar room 3B is broken and won't go down,doors_windows_locks,routine,campus,generated,74,no
+174,window blind in the computer lab is stuck,doors_windows_locks,routine,campus,generated,74,no
+184,curtain rail has fallen down,furniture_fittings,routine,halls,generated,78,no
+185,the curtain pole came off the wall,furniture_fittings,routine,halls,generated,78,no
+186,"curtains won't stay up, the track is broken",furniture_fittings,routine,halls,generated,78,no
+197,kitchen worktop is damaged and peeling,furniture_fittings,routine,halls,generated,84,no
+198,the edge of the worktop has come off,furniture_fittings,routine,halls,generated,84,no
+203,sofa in the kitchen lounge is broken,furniture_fittings,routine,halls,generated,87,no
+204,one leg of the kitchen table is wobbly,furniture_fittings,routine,halls,generated,87,no
+211,hole in the wall in the corridor,furniture_fittings,routine,halls,generated,91,no
+212,plaster is cracking and falling off the wall in my room,furniture_fittings,routine,halls,generated,91,no
+218,the HDMI cable in room 4D is broken so I can't connect my laptop,it_av,routine,campus,generated,94,no
+219,lectern laptop connection doesn't work in room 1Q,it_av,routine,campus,generated,94,no
+254,black mould on the bathroom ceiling,cleaning_pests,routine,halls,generated,110,no
+255,mould growing around my window,cleaning_pests,routine,halls,generated,110,no
+256,there's mould in the corner of my room,cleaning_pests,routine,halls,generated,110,no
+259,wasps nest outside my window,cleaning_pests,routine,halls,generated,112,no
+260,there are wasps coming in from a nest above the window,cleaning_pests,routine,halls,generated,112,no
+281,a large piece of the ceiling has fallen in the corridor,safety,emergency,campus,generated,122,no
+282,part of the ceiling collapsed in the classroom,safety,emergency,campus,generated,122,no
+285,there are exposed electrical wires on the floor in the corridor,safety,emergency,campus,generated,124,no
+286,live cables hanging from the wall by the stairs,safety,emergency,campus,generated,124,no
+287,water is leaking onto the electric fuse box,safety,emergency,halls,generated,125,no
+288,water dripping into the light fitting and it's buzzing,safety,emergency,halls,generated,125,no
+297,the fire exit at the back of S block is blocked with boxes,safety,urgent,campus,generated,129,no
+298,emergency exit door won't open,safety,urgent,campus,generated,129,no
+317,i've locked myself out of my room,no_repair_needed,none,halls,generated,138,no
+318,left my key inside my room and the door shut,no_repair_needed,none,halls,generated,138,no
+319,"locked out of my flat, my key card is inside",no_repair_needed,none,halls,generated,138,no
+341,i need a new key for my bike locker,no_repair_needed,none,halls,generated,149,no
+342,how do i get access to the bike store,no_repair_needed,none,halls,generated,149,no
+355,toilet blocked,plumbing_water,urgent,both,generated,156,no
+356,blocked loo,plumbing_water,urgent,both,generated,156,no
+367,fridge broken,kitchen_appliances,urgent,halls,generated,162,no
+368,oven broke,kitchen_appliances,urgent,halls,generated,162,no
+379,my inbox is flooded with spam emails,no_repair_needed,none,both,generated,168,no
+380,getting a flood of junk emails to my uwe account,no_repair_needed,none,both,generated,168,no
