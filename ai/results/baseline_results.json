@@ -1,0 +1,36 @@
+{
+  "dataset_version": "0.1 (generated, not yet hand-checked)",
+  "test_rows": 59,
+  "chosen_settings": [
+    {
+      "target": "category",
+      "model": "logistic_regression",
+      "C": 2.0,
+      "macro_f1": 0.605
+    },
+    {
+      "target": "priority",
+      "model": "logistic_regression",
+      "C": 1.0,
+      "macro_f1": 0.666
+    }
+  ],
+  "category": {
+    "accuracy": 0.627,
+    "macro_f1": 0.587
+  },
+  "priority": {
+    "model only": {
+      "accuracy": 0.797,
+      "macro_f1": 0.794,
+      "emergency_recall": 0.667,
+      "emergency_precision": 0.75
+    },
+    "model + safety rules": {
+      "accuracy": 0.831,
+      "macro_f1": 0.823,
+      "emergency_recall": 1.0,
+      "emergency_precision": 0.75
+    }
+  }
+}
