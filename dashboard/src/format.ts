@@ -24,6 +24,7 @@ const CATEGORY_LABEL: Record<string, string> = {
   cleaning_pests: 'Cleaning / pests',
   safety: 'Safety',
   no_repair_needed: 'No repair needed',
+  unclassified: 'Not classified yet',
 }
 
 /** "kitchen_appliances" -> "Kitchen appliance" */

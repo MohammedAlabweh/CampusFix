@@ -76,9 +76,35 @@ public class ReportTests : IDisposable
     {
         _api.Ai.Down = true;
         var r = await Create("the oven won't turn on");
-        Assert.Equal("routine", (string)r["priority"]!);
+        Assert.Equal("urgent", (string)r["priority"]!);     // unknown faults get looked at within 8 h
         Assert.True((bool)r["needsReview"]!);
         Assert.Equal("Accommodation Services", (string)r["team"]!);
+        Assert.Equal(TimeSpan.FromHours(8), (DateTime)r["dueBy"]! - (DateTime)r["createdAt"]!);
+    }
+
+    [Fact]
+    public async Task Check_shows_no_priority_when_the_ai_is_down()
+    {
+        _api.Ai.Down = true;
+        var c = await (await _http.PostAsJsonAsync("/api/reports/check", Report("the oven won't turn on")))
+            .Content.ReadFromJsonAsync<JsonNode>();
+        Assert.False((bool)c!["aiAvailable"]!);
+        Assert.Null(c["priority"]);
+    }
+
+    [Fact]
+    public async Task Student_can_send_a_no_repair_report_to_staff_anyway()
+    {
+        var res = await _http.PostAsJsonAsync("/api/reports", new
+        {
+            description = "i forgot my password", area = "campus", location = "Library", reporterId = "24000000",
+            sendToStaff = true,
+        });
+        Assert.Equal(HttpStatusCode.Created, res.StatusCode);
+        var r = (await res.Content.ReadFromJsonAsync<JsonNode>())!;
+        Assert.True((bool)r["needsReview"]!);
+        Assert.Equal("unclassified", (string)r["category"]!);
+        Assert.Equal("Estates", (string)r["team"]!);
     }
 
     [Fact]

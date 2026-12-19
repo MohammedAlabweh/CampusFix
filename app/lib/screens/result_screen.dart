@@ -24,13 +24,13 @@ class _ResultScreenState extends State<ResultScreen> {
   CheckResult get r => widget.result;
   bool get _emergency => r.priority == Priority.emergency;
 
-  Future<void> _send() async {
+  Future<void> _send({bool sendToStaff = false}) async {
     setState(() {
       _sending = true;
       _error = null;
     });
     try {
-      final report = await api.create(widget.description, widget.area, widget.location);
+      final report = await api.create(widget.description, widget.area, widget.location, sendToStaff: sendToStaff);
       if (!mounted) return;
       // Back to home, then open the new report so the student can track it.
       Navigator.of(context).popUntil((route) => route.isFirst);
@@ -73,6 +73,7 @@ class _ResultScreenState extends State<ResultScreen> {
       );
 
   List<Widget> _normal() {
+    if (!r.aiAvailable) return _noAi();
     final p = r.priority ?? Priority.routine;
     final urgent = p == Priority.urgent;
     return [
@@ -182,6 +183,20 @@ class _ResultScreenState extends State<ResultScreen> {
     ];
   }
 
+  /// The AI service is down: don't guess a priority. Staff set it.
+  List<Widget> _noAi() => [
+        GlassCard(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            const Text("We couldn't check this automatically", style: TextStyle(fontSize: 20, fontWeight: FontWeight.w700)),
+            const SizedBox(height: 8),
+            Text('Send it anyway. ${r.team} will review it and set the priority within 8 hours. '
+                'If anyone is in danger, call 999.', style: const TextStyle(fontSize: 16, height: 1.4)),
+          ]),
+        ),
+        const SizedBox(height: 18),
+        PillButton(label: 'Send report', loading: _sending, onPressed: _send),
+      ];
+
   List<Widget> _noRepair() => [
         GlassCard(
           child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
@@ -193,6 +208,10 @@ class _ResultScreenState extends State<ResultScreen> {
         const SizedBox(height: 18),
         PillButton(label: 'Back to home', onPressed: () => Navigator.of(context).popUntil((route) => route.isFirst)),
         const SizedBox(height: 10),
-        TextButton(onPressed: () => Navigator.of(context).pop(), child: const Text('Actually, something is broken')),
+        // Never let the AI block a genuine fault: the student can still send it, flagged for staff.
+        TextButton(
+          onPressed: _sending ? null : () => _send(sendToStaff: true),
+          child: const Text('Something really is broken. Send it to staff'),
+        ),
       ];
 }

@@ -52,9 +52,9 @@ public static class ReportEndpoints
         if (Validate(input) is { } error) return Bad("description", error);
 
         var d = await ai.ClassifyAsync(input.Description.Trim(), AreaText(input.Area), ct);
-        if (d is null)
-            return Results.Ok(new CheckResult(false, "unclassified", Priority.Routine, DefaultTeam(input.Area),
-                "within 7 days", [], NeedsReview: true, AiAvailable: false, null));
+        if (d is null)   // AI down: no priority is shown; staff will set it (see Create)
+            return Results.Ok(new CheckResult(false, "unclassified", null, DefaultTeam(input.Area),
+                "staff will review within 8 hours", [], NeedsReview: true, AiAvailable: false, null));
 
         var noRepair = d.Category == NoRepair;
         return Results.Ok(new CheckResult(noRepair, d.Category, noRepair ? null : ParsePriority(d.Priority),
@@ -71,12 +71,16 @@ public static class ReportEndpoints
         if (Validate(input) is { } error) return Bad("description", error);
 
         var d = await ai.ClassifyAsync(input.Description.Trim(), AreaText(input.Area), ct);
-        if (d?.Category == NoRepair)
+        if (d?.Category == NoRepair && !input.SendToStaff)
             return Results.Problem(HelpMessage, statusCode: StatusCodes.Status422UnprocessableEntity, title: "No repair needed");
 
+        // The student overrode "no repair needed": save it for a person to check, never block it.
+        if (d?.Category == NoRepair) d = null;
+
         var now = clock.GetUtcNow().UtcDateTime;
-        // If the AI is down the report is still saved, flagged for a person to check.
-        var priority = d is null ? Priority.Routine : ParsePriority(d.Priority);
+        // No AI decision (AI down, or overridden): save as Urgent and flag it, so a person
+        // looks within 8 hours rather than an unknown fault waiting 7 days.
+        var priority = d is null ? Priority.Urgent : ParsePriority(d.Priority);
         var report = new Report
         {
             Description = input.Description.Trim(),

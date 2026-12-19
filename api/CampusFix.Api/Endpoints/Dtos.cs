@@ -2,7 +2,11 @@ using CampusFix.Api.Models;
 
 namespace CampusFix.Api.Endpoints;
 
-public record NewReport(string Description, Area Area, string Location, string ReporterId);
+/// <param name="SendToStaff">
+/// The student says "send it anyway" after the AI judged no repair was needed.
+/// The report is saved for a person to check, so a genuine fault is never blocked by the AI.
+/// </param>
+public record NewReport(string Description, Area Area, string Location, string ReporterId, bool SendToStaff = false);
 
 public record ReportUpdate(ReportStatus? Status, Priority? Priority, string? StaffNote);
 

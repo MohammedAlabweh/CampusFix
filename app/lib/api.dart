@@ -18,11 +18,12 @@ class CampusFixApi {
   final http.Client _http;
   static const _json = {'Content-Type': 'application/json'};
 
-  Map<String, dynamic> _body(String description, String area, String location) => {
+  Map<String, dynamic> _body(String description, String area, String location, {bool sendToStaff = false}) => {
         'description': description,
         'area': area,
         'location': location,
         'reporterId': DemoStudent.studentNumber,
+        'sendToStaff': sendToStaff,
       };
 
   Future<dynamic> _send(Future<http.Response> request) async {
@@ -42,9 +43,10 @@ class CampusFixApi {
       CheckResult.fromJson(await _send(_http.post(Uri.parse('$apiUrl/api/reports/check'),
           headers: _json, body: jsonEncode(_body(description, area, location)))));
 
-  Future<Report> create(String description, String area, String location) async =>
+  /// [sendToStaff]: the student overrides "no repair needed", so a person checks it.
+  Future<Report> create(String description, String area, String location, {bool sendToStaff = false}) async =>
       Report.fromJson(await _send(_http.post(Uri.parse('$apiUrl/api/reports'),
-          headers: _json, body: jsonEncode(_body(description, area, location)))));
+          headers: _json, body: jsonEncode(_body(description, area, location, sendToStaff: sendToStaff)))));
 
   Future<List<Report>> myReports() async {
     final list = await _send(_http.get(
