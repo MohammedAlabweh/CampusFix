@@ -19,7 +19,8 @@ flutter pub get
 Needs the .NET API on port 5080 and the AI service on port 8000 (see the root README).
 
 ```
-flutter run              # pick the iPhone simulator, or Chrome
+flutter run -d web-server --web-port 8080   # then open http://localhost:8080
+open -a Simulator && flutter run           # or a real iOS app in the iPhone simulator
 ```
 
 Android emulator: `flutter run --dart-define=API_URL=http://10.0.2.2:5080`

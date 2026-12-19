@@ -23,7 +23,7 @@ Make sure Postgres.app is running (elephant icon in the menu bar), then:
 | 1. AI | `source .venv/bin/activate`<br>`uvicorn campusfix_ai.api:app --app-dir ai` | http://127.0.0.1:8000/docs |
 | 2. API | `cd api`<br>`dotnet run --project CampusFix.Api` | http://localhost:5080/api/health shows `"ai":"up"` |
 | 3. Dashboard | `cd dashboard`<br>`npm run dev` | http://localhost:5173 |
-| 4. App | `cd app`<br>`flutter run` (choose the iPhone simulator or Chrome) | |
+| 4. App | `cd app`<br>`flutter run -d web-server --web-port 8080` | open http://localhost:8080 in Chrome |
 
 Stop any of them with **Control + C**.
 
@@ -38,6 +38,9 @@ Stop any of them with **Control + C**.
 7. Optional: *"I forgot my password"* → **No repair needed**, and no report is created.
 
 ## If something goes wrong
+
+- `flutter run` on Chrome stuck on *"Waiting for connection from debug service"* → stop it and use `flutter run -d web-server --web-port 8080`, then open http://localhost:8080 yourself.
+- Phone-sized view in Chrome: ⌥⌘I → device toolbar icon → pick an iPhone. For a real iOS app: `open -a Simulator`, then `flutter run` and pick the iPhone.
 
 - Dashboard says it can't reach the API → tab 2 isn't running.
 - Health shows `"ai":"down"` → tab 1 isn't running. Reports still save, flagged for review.
