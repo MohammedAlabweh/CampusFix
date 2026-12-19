@@ -15,7 +15,8 @@ Folders:
 - `data/`: labelled descriptions (see `data/README.md` for the format)
 - `notebooks/`: experiments and evaluation
 - `scripts/`: dataset checking and splitting
-- `campusfix_ai/`: reusable code (safety rules now, the classifier service later)
+- `campusfix_ai/`: the AI service: `safety_rules.py`, `classifier.py` (model + rules + routing) and `api.py` (FastAPI)
+- `tests/`: automated tests (`python -m pytest ai`)
 - `models/`: saved trained models
 - `results/`: scores and charts for the poster and report
 
@@ -39,3 +40,32 @@ jupyter notebook ai/notebooks/01_baseline_classifier.ipynb
 ```
 
 In VS Code you can open the notebook directly and press **Run All**.
+
+
+## AI service (API)
+
+```
+python ai/scripts/train_baseline.py                 # only if ai/models/baseline.joblib is missing
+uvicorn campusfix_ai.api:app --reload --app-dir ai
+```
+
+Open http://127.0.0.1:8000/docs, choose **POST /classify → Try it out**, and send:
+
+```json
+{"text": "the oven in our kitchen won't turn on", "area": "halls"}
+```
+
+Reply:
+
+| Field | Meaning |
+| --- | --- |
+| `category`, `priority` | The final decision (after safety rules) |
+| `priority_from_model` | What the model said before the rules |
+| `rules_fired` | Which safety rules forced Emergency, if any |
+| `team` | Accommodation Services (halls), Estates (campus) or Help assistant (no repair) |
+| `response_target` | UWE's target, e.g. "attend within 8 hours" |
+| `needs_review` | `true` when the model is unsure (confidence below 0.40) and no rule fired, so a person should check |
+
+Consistency rules: an emergency is never sent to the help assistant, and a repair category never gets priority `none`.
+
+Tests: `python -m pytest ai` (23 tests: safety rules, routing, emergencies, bad input).
