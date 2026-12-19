@@ -39,3 +39,8 @@ See [`docs/plan.md`](docs/plan.md) for the full plan and [`docs/proposal.md`](do
 ## Current phase
 
 Phase 1: Literature review (5 to 29 November 2026).
+
+
+## Run the demo
+
+See [docs/run-the-demo.md](docs/run-the-demo.md): start the AI service, API, dashboard and app, then follow the 2-minute demo script.

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CampusFix.Api/CampusFix.Api.csproj" />
+  <Project Path="CampusFix.Api.Tests/CampusFix.Api.Tests.csproj" />
+</Solution>
